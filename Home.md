@@ -21,13 +21,13 @@ Welcome to the color-swipe wiki!
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of the game is to make as many correct color swipes as possible in the given time.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+Swiping - each direction of swipe corresponds to a color - match the randomly generated block color with the correct swipe color. there will a decrementing health bar (or timer) and the rate of decrement will be faster the longer the game goes on, will cap at a speed that it will be near impossible for the player to survive. health bar will also decrease for wrong swipes, and increase slightly for correct swipes.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+no levels - block with random color pops up in the middle - every time you match a rectangular box lights up on the side of the match, then fade out. 
 
 [Back to top ^](#)
 
@@ -36,44 +36,49 @@ Welcome to the color-swipe wiki!
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* main menu
+* game scene
 
 #### Controls/Input
-[describe the control scheme used in the game]
+swiping, four different directions of swipe will be registered. 
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+* touch direction (?)
+* gamescene
+* square
+* 
+
 * SKS
-  * [list SKS files you will need to create]
+* gamescene
+* main menu
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+* playable build
+* pseudo code
+* decide health bar or timer (or other feature that makes the game a skill test)
 
-#### Week 1
-_planing your game_
-* [goals for the week]
 
-#### Week 2
-_finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+#### Day 1
+* brainstorm how to structure the code
+* write out the pseudo code.
 
-#### Week 3
-* [goals for the week]
 
-#### Week 4
-* [goals for the week, should be finishing all core gameplay]
+#### Day 2
+* implement the health bar or the timer
+* have playable build by end of day
+* user testing
 
-#### Week 5
-_starting the polish_
-* [goals for the week]
 
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+#### Day 3
+* if time permits - find monkey sprites
+* add other polish, make goal boxes prettier
+
+
+
 
 [Back to top ^](#)
